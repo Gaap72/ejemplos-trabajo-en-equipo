@@ -1,0 +1,4 @@
+# Finales de línea LF en todo el repositorio (los hooks de sh fallan con CRLF en Windows)
+* text=auto eol=lf
+*.png binary
+*.jpg binary

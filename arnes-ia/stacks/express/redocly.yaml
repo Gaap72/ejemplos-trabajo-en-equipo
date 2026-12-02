@@ -1,0 +1,6 @@
+# Linter de OpenAPI (Redocly CLI). Con `apis`, `redocly lint` sabe qué archivo revisar sin argumentos.
+apis:
+  principal:
+    root: openapi.yaml
+extends:
+  - recommended

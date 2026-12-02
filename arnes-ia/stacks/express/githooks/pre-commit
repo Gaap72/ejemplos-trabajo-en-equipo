@@ -1,0 +1,9 @@
+#!/bin/sh
+# Hook de pre-commit del arnés: nada llega a un commit sin pasar las verificaciones.
+# Se activa con `npm run hooks:instalar` (git config core.hooksPath githooks).
+echo "arnes-ia: verificando antes del commit (lint, formato, tipos, arquitectura, trazabilidad y pruebas)..."
+if ! npm run verificar --silent; then
+  echo ""
+  echo "arnes-ia: commit cancelado. Corrige lo que falló y vuelve a intentarlo."
+  exit 1
+fi

@@ -1,0 +1,23 @@
+// Modelo del módulo de referencia. En un proyecto nuevo se reemplaza por el modelo del dominio.
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Nota {
+  id            String    @id @default(uuid())
+  titulo        String    @unique
+  contenido     String    @default("")
+  fechaLimite   DateTime?
+  archivada     Boolean   @default(false)
+  creadaEn      DateTime  @default(now())
+  actualizadaEn DateTime  @updatedAt
+
+  @@map("notas")
+}
