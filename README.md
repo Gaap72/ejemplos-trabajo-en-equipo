@@ -6,7 +6,7 @@ Este repositorio reúne **solo las partes que yo programé** en proyectos hechos
 
 | Carpeta | Proyecto (en equipo) | Mi parte | Stack |
 |---|---|---|---|
-| [`appiglesia/`](appiglesia/) | **AppIglesia**: administración interna de una iglesia ([repo del equipo](https://github.com/Gaap72/Iglesy-App-C)) | Módulos de **eventos y calendario, asistencia (pase de lista e historial), anuncios y cartelera pública**: backend y frontend con sus pruebas | Express · TypeScript · Zod · Vitest · React · MSW |
+| [`appiglesia/`](appiglesia/) | **AppIglesia**: administración interna de una iglesia ([repo del equipo](https://github.com/Asahel-Pech20/Iglesy-App-C)) | Módulos de **eventos y calendario, asistencia (pase de lista e historial), anuncios y cartelera pública**: backend y frontend con sus pruebas | Express · TypeScript · Zod · Vitest · React · MSW |
 | [`ecclesia-geografia/`](ecclesia-geografia/) | **Ecclesia**: sistema nacional de gestión de iglesias | Módulo **geografía**: catálogo de estados, municipios y localidades del INEGI, repositorio con Prisma, migración y pruebas (unitarias, de API y de base de datos) | Express · TypeScript · Prisma · PostgreSQL · Vitest |
 | [`arnes-ia/`](arnes-ia/) | **arnes-ia**: arnés para desarrollar con Claude Code dentro de una arquitectura propia | Plantillas de contexto y prompts, ADR, módulo de referencia y verificaciones automáticas | TypeScript · Claude Code · ESLint · dependency-cruiser · Vitest |
 
